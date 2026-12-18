@@ -13,6 +13,16 @@ To write a Python program that handles an **IndexError** when trying to access a
 ## 🧾 Program
 Add code here
 
+```python
+list1 = [10, 20, 30, 40, 50]
+
+try:
+    print(list1[5])
+
+except IndexError:
+    print("You're out of list range")
+```
 ## Output
+<img width="412" height="185" alt="image" src="https://github.com/user-attachments/assets/6e045ba6-c48a-4fc8-8c79-2b032ace8163" />
 
 ## Result
