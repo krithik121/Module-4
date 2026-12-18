@@ -32,7 +32,29 @@ To write a Python program that sorts a dictionary's:
 ## 🧪Program
 Add Code here
 
+```python
+student_scores = {
+    "Charlie": 85,
+    "Alice": 92,
+    "Bob": 78,
+    "Diana": 95
+}
+
+sorted_by_keys = dict(sorted(student_scores.items()))
+
+sorted_by_values = dict(sorted(student_scores.items(), key=lambda item: item[1]))
+
+print("Original Dictionary:", student_scores)
+print("Sorted by Keys:", sorted_by_keys)
+print("Sorted by Values:", sorted_by_values)
+
+
+```
+
 ## Sample Output
+
+<img width="805" height="252" alt="image" src="https://github.com/user-attachments/assets/312adda7-a14e-495f-8643-68ebb370bcba" />
+
 
 ## Result
 
